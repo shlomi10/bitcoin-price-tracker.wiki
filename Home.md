@@ -28,9 +28,22 @@ A complete solution for tracking Bitcoin price, with full automation, testing, a
 
 ## Folder Structure
 
-├── business_logic/ # Core logic (logging, tracking)
-├── utils/ # Email + graph tools
-├── ui/ # FastAPI app
-├── tests/ # pytest + Allure tests
-├── Dockerfile, docker-compose.yml
-├── main.py
+bitcoin-price-tracker/
+├── business_logic/
+│   └── tracker.py
+│   └── logger.py
+├── ui/
+│   ├── main.py
+├── utils/
+│   ├── graph_generator.py
+│   └── email_sender.py
+├── tests/
+│   ├── test_tracker.py
+│   ├── test_graph_generator.py
+│   └── test_email_sender.py
+├── Dockerfile
+├── Dockerfile.api
+├── docker-compose.yml
+├── requirements.txt
+├── .env.example
+└── main.py
