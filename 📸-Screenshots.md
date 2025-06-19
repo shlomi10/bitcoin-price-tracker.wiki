@@ -1,8 +1,8 @@
 BTC graph (output/graph.png)
-![](https://ibb.co/VY646fNX)
+![graph](https://ibb.co/VY646fNX)
 
 Email preview 
-![](https://ibb.co/wN30vXJJ)
+![email](https://ibb.co/wN30vXJJ)
 
 Allure report snippet
-![](https://ibb.co/8LVx0qvy)
+![Allure report](https://ibb.co/8LVx0qvy)
