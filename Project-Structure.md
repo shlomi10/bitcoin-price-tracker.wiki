@@ -1,24 +1,27 @@
 # 📦 Project Structure
 
+```text
 .
 ├── business_logic/
-│ ├── logger.py
-│ └── tracker.py
+│   ├── logger.py
+│   └── tracker.py
 ├── utils/
-│ ├── email_sender.py
-│ └── graph_generator.py
+│   ├── email_sender.py
+│   └── graph_generator.py
 ├── ui/
-│ └── main.py # FastAPI UI
+│   └── main.py          # FastAPI UI
 ├── tests/
-│ └── test_*.py # pytest tests
+│   └── test_*.py        # pytest tests
 ├── output/
-│ └── price.json # Saved BTC data
-├── .env # Environment variables (excluded)
+│   └── price.json       # Saved BTC data
+├── .env                 # Environment variables (excluded)
 ├── requirements.txt
 ├── Dockerfile
 ├── Dockerfile.api
 ├── docker-compose.yml
-└── main.py # Entrypoint to logic
+└── main.py              # Entrypoint to logic
+```
+
 
 
 ## Key Components
