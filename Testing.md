@@ -8,11 +8,13 @@
 
 ## Structure
 
+```text
 tests/
-│
-├── test_tracker.py # Tests for the BTC tracker logic
-├── test_email_sender.py # Mocks SMTP and verifies email logic
+├── test_tracker.py         # Tests for the BTC tracker logic
+├── test_email_sender.py    # Mocks SMTP and verifies email logic
 ├── test_graph_generator.py # Validates the graph PNG is created
+```
+
 
 
 ## Example
