@@ -1,4 +1,4 @@
-# Project Architecture
+# 🧱 Project Architecture
 
 This project is structured into modular components for separation of concerns and clarity.
 
