@@ -28,12 +28,13 @@ A complete solution for tracking Bitcoin price, with full automation, testing, a
 
 ## Folder Structure
 
+```text
 bitcoin-price-tracker/
 ├── business_logic/
-│   └── tracker.py
+│   ├── tracker.py
 │   └── logger.py
 ├── ui/
-│   ├── main.py
+│   └── main.py
 ├── utils/
 │   ├── graph_generator.py
 │   └── email_sender.py
@@ -47,3 +48,5 @@ bitcoin-price-tracker/
 ├── requirements.txt
 ├── .env.example
 └── main.py
+```
+
